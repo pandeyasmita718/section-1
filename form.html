@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>admission form</title>
+</head>
+<body>
+
+    <h1>student admission form</h1>
+
+    <form>
+
+    <label for="">student name</label>
+    <input type="text" required minlength="4">
+
+    <br>
+    <br>
+
+    <label for="">student email</label>
+    <input type="text">
+
+    <br>
+    <br>
+
+
+    <label for="">student  date of birth</label>
+    <input type="date">
+    
+
+
+    <br>
+    <br>
+
+    <label for="">gender</label>
+    <input type="radio" name="gender"> male
+    <input type="radio" name="gender">female
+    
+
+
+    <br>
+    <br>
+
+    <label for="">address</label>
+    <textarea cols="20" rows="4"></textarea>
+
+    <br>
+    <br>
+    <label for="">select course</label>
+
+    <select>
+        <option >MERN stack development</option>
+        <option > data science</option>
+        <option >devops</option>
+        <option >UI UX</option>
+        <option > data analytics</option>
+
+        </select>
+        <br>
+        <br>
+
+        <label for="">select college</label>
+        <input type="text" list="college">
+
+        <datalist id="college">
+            <option >NPGC</option>
+            <option >BBDITM</option>
+            <option >BBD</option>
+            <option >BBAU</option>
+            <option >LU</option>
+            <option >amity</option>
+            <option >study hall</option>
+        </datalist>
+    l
+    
+
+
+    <br>
+    <br>
+    <input type="checkbox" id="terms">
+    <label for="terms"> Accept terms&conditions</label>
+
+    <br>
+    <br>
+    <details>
+
+    <summary>View terms&conditions</summary>
+    <p>Read Carefully</p>
+    </details>
+
+    <button type="submit"> submit</button>
+
+    </form>
+    
+</body>
+</html>
