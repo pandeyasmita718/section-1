@@ -5,22 +5,69 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 
+    <link href="https://fonts.googleapis.com/css?family=Roboto:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic" rel="stylesheet" />
+
     <style>
+
+        *{
+            font-family: Roboto;
+        }
         .card{
-            border: 2px solid red;
+            /* border: 2px solid red; */
             width: 20%;
             background-color: antiquewhite;
             border-radius: 10px;
             padding: 20px;
 
+
+            box-shadow: 3px 3px 5px 0px rgba(0, 0, 0, 0.37);
+
         }
+
         body{
             display: flex;
             justify-content: center;
             align-items: center;
             height: 100vh;
-            background-color: bisque;
+            background-color:lightgray;
 
+        }
+        .form-title{
+            text-align:center ;
+            font: size 30px; ;
+
+        }
+        .text-input{
+            display: block;
+            width: 100%;
+            padding: 10px 20px;
+            border-radius: 5px;
+            box-sizing: border-box;
+            margin-bottom: 30px;
+            margin-top: 5px;
+            border: none;
+            border: 1px solid black;
+
+        }
+        .btn-submit{
+            background-color: brown;
+            color: white;
+            width: 100%;
+            padding: 10px;
+            border-radius: 5px;
+            border: none;
+        }
+        .link{
+            text-decoration:none ;
+            color: blueviolet;
+            display: block;
+            margin: 10px;
+        }
+        .forget-link{
+        text-align: right;
+        }
+        .signup-link{
+            text-align: center;
         }
     </style>
 </head>
@@ -29,10 +76,14 @@
         <h2 class="form-title">Login Form</h2>
         <form>
             <label for="">Email address</label>
-            <input type="email">
+            <input class="text-input" type="email">
             <label for="">Password</label>
             <input class="text-input" type="password">
+            <a href="#" class="link forget">forgot password</a>
             <button class="btn-submit">Submit</button>
+            <a href="#" class="link signup-link">
+                Not Registered Yet? Signup Now
+            </a>
 
 
         </form>
